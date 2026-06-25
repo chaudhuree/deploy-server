@@ -1,0 +1,101 @@
+[1:23:10 PM] --- Starting Build for Project: react simple invoice generator ---
+[1:23:10 PM] Directory: C:\Users\USER\OneDrive\Desktop\vecel clone\server\data\deployments\react-simple-invoice-generator
+[1:23:10 PM] Executing Build Command: npm install --legacy-peer-deps && npm run build
+[1:25:03 PM] [ERROR] npm warn deprecated inflight@1.0.6: This module is not supported, and leaks memory. Do not use it. Check out lru-cache if you want a good and tested way to coalesce async requests by a key value, which is much more comprehensive and powerful.
+[1:25:03 PM] [ERROR] npm warn deprecated @babel/plugin-proposal-private-methods@7.17.12: This proposal has been merged to the ECMAScript standard and thus this plugin is no longer maintained. Please use @babel/plugin-transform-private-methods instead.
+[1:25:03 PM] [ERROR] npm warn deprecated @babel/plugin-proposal-numeric-separator@7.16.7: This proposal has been merged to the ECMAScript standard and thus this plugin is no longer maintained. Please use @babel/plugin-transform-numeric-separator instead.
+[1:25:03 PM] [ERROR] npm warn deprecated @babel/plugin-proposal-unicode-property-regex@7.17.12: This proposal has been merged to the ECMAScript standard and thus this plugin is no longer maintained. Please use @babel/plugin-transform-unicode-property-regex instead.
+[1:25:03 PM] [ERROR] npm warn deprecated @babel/plugin-proposal-optional-catch-binding@7.16.7: This proposal has been merged to the ECMAScript standard and thus this plugin is no longer maintained. Please use @babel/plugin-transform-optional-catch-binding instead.
+[1:25:03 PM] [ERROR] npm warn deprecated @babel/plugin-proposal-json-strings@7.17.12: This proposal has been merged to the ECMAScript standard and thus this plugin is no longer maintained. Please use @babel/plugin-transform-json-strings instead.
+[1:25:03 PM] [ERROR] npm warn deprecated @babel/plugin-proposal-private-property-in-object@7.17.12: This proposal has been merged to the ECMAScript standard and thus this plugin is no longer maintained. Please use @babel/plugin-transform-private-property-in-object instead.
+[1:25:03 PM] [ERROR] npm warn deprecated @babel/plugin-proposal-dynamic-import@7.16.7: This proposal has been merged to the ECMAScript standard and thus this plugin is no longer maintained. Please use @babel/plugin-transform-dynamic-import instead.
+[1:25:03 PM] [ERROR] npm warn deprecated @babel/plugin-proposal-logical-assignment-operators@7.17.12: This proposal has been merged to the ECMAScript standard and thus this plugin is no longer maintained. Please use @babel/plugin-transform-logical-assignment-operators instead.
+[1:25:03 PM] [ERROR] npm warn deprecated @babel/plugin-proposal-nullish-coalescing-operator@7.17.12: This proposal has been merged to the ECMAScript standard and thus this plugin is no longer maintained. Please use @babel/plugin-transform-nullish-coalescing-operator instead.
+[1:25:03 PM] [ERROR] npm warn deprecated @babel/plugin-proposal-class-static-block@7.18.0: This proposal has been merged to the ECMAScript standard and thus this plugin is no longer maintained. Please use @babel/plugin-transform-class-static-block instead.
+[1:25:03 PM] [ERROR] npm warn deprecated @babel/plugin-proposal-export-namespace-from@7.17.12: This proposal has been merged to the ECMAScript standard and thus this plugin is no longer maintained. Please use @babel/plugin-transform-export-namespace-from instead.
+[1:25:03 PM] [ERROR] npm warn deprecated @babel/plugin-proposal-class-properties@7.17.12: This proposal has been merged to the ECMAScript standard and thus this plugin is no longer maintained. Please use @babel/plugin-transform-class-properties instead.
+[1:25:03 PM] [ERROR] npm warn deprecated stable@0.1.8: Modern JS already guarantees Array#sort() is a stable sort, so this library is deprecated. See the compatibility table on MDN: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/sort#browser_compatibility
+[1:25:03 PM] [ERROR] npm warn deprecated rimraf@2.7.1: Rimraf versions prior to v4 are no longer supported
+[1:25:03 PM] [ERROR] npm warn deprecated source-map-resolve@0.6.0: See https://github.com/lydell/source-map-resolve#deprecated
+[1:25:03 PM] [ERROR] npm warn deprecated @babel/plugin-proposal-async-generator-functions@7.17.12: This proposal has been merged to the ECMAScript standard and thus this plugin is no longer maintained. Please use @babel/plugin-transform-async-generator-functions instead.
+[1:25:03 PM] [ERROR] npm warn deprecated @humanwhocodes/config-array@0.9.5: Use @eslint/config-array instead
+[1:25:03 PM] [ERROR] npm warn deprecated acorn-import-assertions@1.8.0: package has been renamed to acorn-import-attributes
+[1:25:03 PM] [ERROR] npm warn deprecated @babel/plugin-proposal-optional-chaining@7.17.12: This proposal has been merged to the ECMAScript standard and thus this plugin is no longer maintained. Please use @babel/plugin-transform-optional-chaining instead.
+[1:25:03 PM] [ERROR] npm warn deprecated rimraf@3.0.2: Rimraf versions prior to v4 are no longer supported
+[1:25:03 PM] [ERROR] npm warn deprecated rimraf@3.0.2: Rimraf versions prior to v4 are no longer supported
+[1:25:03 PM] [ERROR] npm warn deprecated @babel/plugin-proposal-object-rest-spread@7.18.0: This proposal has been merged to the ECMAScript standard and thus this plugin is no longer maintained. Please use @babel/plugin-transform-object-rest-spread instead.
+[1:25:03 PM] [ERROR] npm warn deprecated glob@7.2.3: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
+[1:25:04 PM] [ERROR] npm warn deprecated @humanwhocodes/object-schema@1.2.1: Use @eslint/object-schema instead
+[1:25:04 PM] [ERROR] npm warn deprecated babel-eslint@10.1.0: babel-eslint is now @babel/eslint-parser. This package will no longer receive updates.
+[1:25:05 PM] [ERROR] npm warn deprecated source-map@0.8.0-beta.0: The work that was done in this beta branch won't be included in future versions
+[1:25:06 PM] [ERROR] npm warn deprecated uuid@8.3.2: uuid@10 and below is no longer supported.  For ESM codebases, update to uuid@latest.  For CommonJS codebases, use uuid@11 (but be aware this version will likely be deprecated in 2028).
+[1:25:10 PM] [ERROR] npm warn deprecated eslint@8.16.0: This version is no longer supported. Please see https://eslint.org/version-support for other options.
+[1:25:12 PM] [ERROR] npm warn deprecated @mui/base@5.0.0-alpha.82: This package has been replaced by @base-ui/react
+[1:25:22 PM] [ERROR] npm warn deprecated core-js-pure@3.22.7: core-js-pure@<3.23.3 is no longer maintained and not recommended for usage due to the number of issues. Because of the V8 engine whims, feature detection in old core-js versions could cause a slowdown up to 100x even if nothing is polyfilled. Some versions have web compatibility issues. Please, upgrade your dependencies to the actual version of core-js-pure.
+[1:25:22 PM] [ERROR] npm warn deprecated core-js@3.22.7: core-js@<3.23.3 is no longer maintained and not recommended for usage due to the number of issues. Because of the V8 engine whims, feature detection in old core-js versions could cause a slowdown up to 100x even if nothing is polyfilled. Some versions have web compatibility issues. Please, upgrade your dependencies to the actual version of core-js.
+[1:25:45 PM] [ERROR] npm warn deprecated @faker-js/faker@7.1.0: Please update to a newer version.
+[1:26:30 PM] added 1128 packages, and audited 1129 packages in 3m
+[1:26:30 PM] 157 packages are looking for funding
+  run `npm fund` for details
+[1:26:30 PM] 53 vulnerabilities (6 low, 20 moderate, 23 high, 4 critical)
+
+To address issues that do not require attention, run:
+  npm audit fix
+
+To address all issues (including breaking changes), run:
+  npm audit fix --force
+
+Run `npm audit` for details.
+[1:26:31 PM] > react-simple-invoice-generator@0.1.1 build
+> cross-env NODE_ENV=production webpack --config webpack.config.babel.js
+[1:26:35 PM] [ERROR] Browserslist: caniuse-lite is outdated. Please run:
+  npx browserslist@latest --update-db
+  Why you should do it regularly: https://github.com/browserslist/browserslist#browsers-data-updating
+[1:26:43 PM] [ERROR] Failed to load ./.env.
+[1:26:52 PM] [ERROR] Browserslist: caniuse-lite is outdated. Please run:
+  npx browserslist@latest --update-db
+  Why you should do it regularly: https://github.com/browserslist/browserslist#browsers-data-updating
+[1:27:46 PM] assets by path [1m[32massets/[39m[22m 847 KiB
+  assets by path [1m[32massets/fonts/Be_Vietnam_Pro/*.ttf[39m[22m 797 KiB
+    asset [1m[32massets/fonts/Be_Vietnam_Pro/BeVietnamPro-MediumItalic.ttf[39m[22m 135 KiB [1m[32m[emitted][39m[22m [from: src/assets/fonts/Be_Vietnam_Pro/BeVietnamPro-MediumItalic.ttf] [1m[32m[copied][39m[22m
+    asset [1m[32massets/fonts/Be_Vietnam_Pro/BeVietnamPro-Italic.ttf[39m[22m 134 KiB [1m[32m[emitted][39m[22m [from: src/assets/fonts/Be_Vietnam_Pro/BeVietnamPro-Italic.ttf] [1m[32m[copied][39m[22m
+    + 4 assets
+  asset [1m[32massets/images/background_header.jpg[39m[22m 50.1 KiB [1m[32m[emitted][39m[22m [from: src/assets/images/background_header.jpg] [1m[32m[copied][39m[22m
+  asset [1m[32massets/.gitkeep[39m[22m 0 bytes [1m[32m[emitted][39m[22m [from: src/assets/.gitkeep] [1m[32m[copied][39m[22m
+assets by info 2.22 MiB [1m[32m[immutable][39m[22m
+  assets by path [1m[32m*.js[39m[22m 2.17 MiB
+    asset [1m[33mvendor.989390bd8db9b07db9df.js[39m[22m [1m[33m2.11 MiB[39m[22m [1m[32m[emitted][39m[22m [1m[32m[immutable][39m[22m [1m[32m[minimized][39m[22m [1m[33m[big][39m[22m (name: vendor) (id hint: commons) 1 related asset
+    asset [1m[32m691.8dd8bf060b2b4cc802b6.js[39m[22m 48.4 KiB [1m[32m[emitted][39m[22m [1m[32m[immutable][39m[22m [1m[32m[minimized][39m[22m
+    + 3 assets
+  asset [1m[32m5dc9eb5b34be6acf5747.jpg[39m[22m 50.1 KiB [1m[32m[emitted][39m[22m [1m[32m[immutable][39m[22m [from: src/assets/images/background_header.jpg]
+  asset [1m[32mmain.74438690352daf78ff34.css[39m[22m 316 bytes [1m[32m[emitted][39m[22m [1m[32m[immutable][39m[22m (name: main)
+asset [1m[32mindex.html[39m[22m 968 bytes [1m[32m[emitted][39m[22m
+Entrypoint [1mmain[39m[22m [1m[33m[big][39m[22m 2.13 MiB = [1m[32mruntime.f3e6fef55a03f28d0b4f.js[39m[22m 3.55 KiB [1m[32mvendor.989390bd8db9b07db9df.js[39m[22m 2.11 MiB [1m[32mmain.74438690352daf78ff34.css[39m[22m 316 bytes [1m[32mmain.a513db218b91dd76ceca.js[39m[22m 12 KiB
+orphan modules 9.15 MiB (javascript) 997 bytes (runtime) [1m[33m[orphan][39m[22m 11554 modules
+runtime modules 8.79 KiB 14 modules
+cacheable modules 5.68 MiB (javascript) 315 bytes (css/mini-extract) 50.1 KiB (asset)
+  modules by path [1m./node_modules/[39m[22m 4.51 MiB
+    javascript modules 4.43 MiB 576 modules
+    json modules 86.7 KiB 8 modules
+  modules by path [1m./src/[39m[22m 1.17 MiB (javascript) 315 bytes (css/mini-extract) 50.1 KiB (asset)
+    javascript modules 1.17 MiB 14 modules
+    css ./node_modules/css-loader/dist/cjs.js!./node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[9].use[2]!./node_modules/resolve-url-loader/index.js??ruleSet[1].rules[9].use[3]!./node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[9].use[4]![1m./src/styles/styles.scss[39m[22m 315 bytes [1m[33m[built][39m[22m [1m[33m[code generated][39m[22m
+    [1m./src/assets/images/background_header.jpg[39m[22m 42 bytes (javascript) 50.1 KiB (asset) [1m[33m[built][39m[22m [1m[33m[code generated][39m[22m
+  [1mutil (ignored)[39m[22m 15 bytes [1m[33m[built][39m[22m [1m[33m[code generated][39m[22m
+  [1m./streams (ignored)[39m[22m 15 bytes [1m[33m[built][39m[22m [1m[33m[code generated][39m[22m
+  [1m./extend-node (ignored)[39m[22m 15 bytes [1m[33m[built][39m[22m [1m[33m[code generated][39m[22m
+  [1mcrypto (ignored)[39m[22m 15 bytes [1m[33m[optional][39m[22m [1m[33m[built][39m[22m [1m[33m[code generated][39m[22m
+  [1mutil (ignored)[39m[22m 15 bytes [1m[33m[built][39m[22m [1m[33m[code generated][39m[22m
+
+[1m[33mWARNING[39m[22m in [1m
+C:\Users\USER\OneDrive\Desktop\vecel clone\server\data\deployments\react-simple-invoice-generator\src\components\invoices\invoice-recipient.tsx
+  27:58  warning  [1m[31mUnexpected[39m[22m[1m any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Users\USER\OneDrive\Desktop\vecel clone\server\data\deployments\react-simple-invoice-generator\src\components\invoices\invoice-sender.tsx
+  28:58  warning  [1m[31mUnexpected[39m[22m[1m any. Specify a different type  @typescript-eslint/no-explicit-any
+
+✖ 2 problems (0 errors, 2 warnings)
+[39m[22m
+
+webpack 5.72.1 compiled with [1m[33m1 warning[39m[22m in 61792 ms
+[1:27:47 PM] Build completed successfully.

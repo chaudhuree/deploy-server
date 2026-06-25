@@ -1,0 +1,30 @@
+[3:32:12 PM] --- Starting Build for Project: vite-react-typescript-shadcnui-template ---
+[3:32:12 PM] Directory: C:\Users\USER\OneDrive\Desktop\vecel clone\server\data\deployments\vite-react-typescript-shadcnui-template\versions\1
+[3:32:12 PM] Language/Preset: react
+[3:32:12 PM] Executing Build Command: npm install && npm run build
+[3:32:18 PM] [BUILD STDERR] npm warn deprecated lodash.template@4.5.0: This package is deprecated. Use https://socket.dev/npm/package/eta instead.
+[3:32:19 PM] [BUILD STDERR] npm warn deprecated node-domexception@1.0.0: Use your platform's native DOMException instead
+[3:32:30 PM] added 478 packages, and audited 479 packages in 17s
+[3:32:30 PM] 117 packages are looking for funding
+  run `npm fund` for details
+[3:32:30 PM] 22 vulnerabilities (4 low, 7 moderate, 11 high)
+
+To address all issues, run:
+  npm audit fix
+
+Run `npm audit` for details.
+[3:32:31 PM] > vite-template@0.0.0 build
+> tsc -b && vite build
+[3:32:36 PM] [36mvite v6.3.5 [32mbuilding for production...[36m[39m
+[3:32:38 PM] transforming...
+[3:32:38 PM] [BUILD STDERR] Browserslist: browsers data (caniuse-lite) is 14 months old. Please run:
+  npx update-browserslist-db@latest
+  Why you should do it regularly: https://github.com/browserslist/update-db#readme
+[3:32:44 PM] [32m✓[39m 2104 modules transformed.
+[3:32:44 PM] rendering chunks...
+[3:32:45 PM] computing gzip size...
+[3:32:45 PM] [2mdist/[22m[32mindex.html                 [39m[1m[2m  0.48 kB[22m[1m[22m[2m │ gzip:   0.31 kB[22m
+[3:32:45 PM] [2mdist/[22m[35massets/index-062hgPCE.css  [39m[1m[2m 28.92 kB[22m[1m[22m[2m │ gzip:   5.71 kB[22m
+[2mdist/[22m[36massets/index-BOTUiCS9.js   [39m[1m[2m443.95 kB[22m[1m[22m[2m │ gzip: 145.01 kB[22m
+[3:32:45 PM] [32m✓ built in 8.12s[39m
+[3:32:45 PM] Build completed successfully.

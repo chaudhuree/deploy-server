@@ -1,0 +1,21 @@
+[1:43:45 PM] --- Starting Build for Project: test-node-app ---
+[1:43:45 PM] Directory: C:\Users\USER\OneDrive\Desktop\vecel clone\server\data\deployments\test-node-app\versions\2
+[1:43:45 PM] Language/Preset: Automatic
+[1:43:45 PM] Executing Build Command: npm install
+[1:43:47 PM] up to date, audited 1 package in 980ms
+[1:43:47 PM] found 0 vulnerabilities
+[1:43:47 PM] Build completed successfully.
+[1:43:47 PM] --- Starting Node.js Application on Port 9001 ---
+[1:43:47 PM] Running: npm start
+[1:43:47 PM] > demo-node-app@1.0.0 start
+> node index.js
+[1:43:47 PM] 🚀 Demo Node.js application running on port 9001
+[2:17:25 PM] Stopping application process...
+[2:17:25 PM] Application stopped successfully.
+[2:17:27 PM] --- Starting Node.js Application on Port 9001 ---
+[2:17:27 PM] Running: npm start
+[2:17:28 PM] > demo-node-app@1.0.0 start
+> node index.js
+[2:17:28 PM] 🚀 Demo Node.js application running on port 9001
+[2:17:47 PM] Stopping application process...
+[2:17:47 PM] Application stopped successfully.
